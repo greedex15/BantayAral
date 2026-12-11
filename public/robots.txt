@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /student/
+Disallow: /students/
+Disallow: /grades/
+Disallow: /class-records/
+Disallow: /portal/
